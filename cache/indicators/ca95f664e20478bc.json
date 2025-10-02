@@ -1,0 +1,25 @@
+{
+  "key": "indicators_AAPL_macd_rsi_sma_50_3mo",
+  "data": {
+    "symbol": "AAPL",
+    "period": "3mo",
+    "indicators": {
+      "rsi": {
+        "current": 70.44,
+        "description": "Relative Strength Index (14-period)"
+      },
+      "macd": {
+        "macd": 7.45,
+        "signal": 6.62,
+        "histogram": 0.83,
+        "description": "MACD (12, 26, 9)"
+      },
+      "sma_50": {
+        "current": 230.94,
+        "description": "Simple Moving Average (50-period)"
+      }
+    }
+  },
+  "cached_at": "2025-10-01T21:43:45.237629",
+  "expires_at": "2025-10-01T22:13:45.237635"
+}

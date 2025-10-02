@@ -1,0 +1,17 @@
+{
+  "key": "price_AAPL",
+  "data": {
+    "symbol": "AAPL",
+    "price": 256.4,
+    "open": 255.04,
+    "high": 258.79,
+    "low": 254.95,
+    "volume": 20545110,
+    "previous_close": 254.63,
+    "change": 1.77,
+    "change_percent": 0.7,
+    "timestamp": "2025-10-01T21:34:23.767542"
+  },
+  "cached_at": "2025-10-01T21:34:23.767708",
+  "expires_at": "2025-10-01T21:39:23.767711"
+}

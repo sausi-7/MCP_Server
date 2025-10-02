@@ -1,0 +1,40 @@
+{
+  "key": "compare_AAPL_GOOGL_MSFT_1mo",
+  "data": {
+    "period": "1mo",
+    "stocks": [
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "current_price": 256.19,
+        "period_return": 11.52,
+        "high": 258.79,
+        "low": 225.95,
+        "average_volume": 58522820,
+        "market_cap": 3814367690752
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "current_price": 515.97,
+        "period_return": 2.15,
+        "high": 519.3,
+        "low": 492.37,
+        "average_volume": 19642781,
+        "market_cap": 3835327938560
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "current_price": 243.05,
+        "period_return": 15.1,
+        "high": 256.0,
+        "low": 206.02,
+        "average_volume": 38374808,
+        "market_cap": 2984515993600
+      }
+    ]
+  },
+  "cached_at": "2025-10-01T21:59:25.873203",
+  "expires_at": "2025-10-01T22:59:25.873260"
+}
